@@ -6,6 +6,11 @@ and assorted collections of forensic resources online.
 
 All contributions welcome. Please propose changes using github issue https://github.com/ivbeg/awesome-forensictools/issues or by direct writing pull request.
 
+> [!WARNING]
+> **No automated issues or pull requests from AI agents.** Automatically submitting issues or pull requests created by AI agents
+> is a serious insult to the maintainers and a violation of the contribution rules of this repository.
+> The only exception is the project team and its maintainers. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ### Table of contents / Содержание
 * [Collections](#collections-of-tools)
 * [Satellite and mapping services](#satellite-and-mapping-services)
